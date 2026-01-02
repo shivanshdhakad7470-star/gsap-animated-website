@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Sidcup Golf</title>
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="login-page">
+
+  <!-- BACKGROUND OVERLAY -->
+  <div class="login-overlay"></div>
+
+  <!-- LOGIN CARD -->
+  <div class="login-card">
+    <div class="login-icon">
+      <i class="fa-solid fa-right-to-bracket"></i>
+    </div>
+
+    <h2>Sign in with email</h2>
+    <p class="sub-text">
+      Make a new start & explore Sidcup Family Golf
+    </p>
+
+    <form action="/login" method="POST">
+      <div class="input-group">
+        <i class="fa-regular fa-envelope"></i>
+        <input type="email" name="email" placeholder="Email" required />
+      </div>
+
+      <div class="input-group">
+        <i class="fa-solid fa-lock"></i>
+        <input type="password" name="password" placeholder="Password" required />
+      </div>
+
+      <button type="submit" class="login-btn">
+        Get Started
+      </button>
+    </form>
+
+    <p class="back-home">
+      <a href="/">← Back to Home</a>
+    </p>
+  </div>
+
+</body>
+</html>
+
